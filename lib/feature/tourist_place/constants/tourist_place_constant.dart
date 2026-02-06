@@ -1,0 +1,3 @@
+class TouristPlaceConstant {
+  TouristPlaceConstant._();
+}

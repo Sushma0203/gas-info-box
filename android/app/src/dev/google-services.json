@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "746617280057",
+    "project_id": "gokarneshwor-municipality",
+    "storage_bucket": "gokarneshwor-municipality.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:746617280057:android:010174d364470623c75fe8",
+        "android_client_info": {
+          "package_name": "com.gas.gokarneshwor.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnMOblhHMUCY_Ng0f-uO58P2eIEM64uvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "/Users/sasen/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/sasen/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/sasen/Documents/gas/gas/android/app/.cxx/Debug/475tf354/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/sasen/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/sasen/Documents/gas/gas/android/app/.cxx/Debug/475tf354/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

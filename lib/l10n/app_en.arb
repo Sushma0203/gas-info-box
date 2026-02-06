@@ -1,0 +1,68 @@
+{ 
+  "@_Authentication": "============ Authentication ================",
+  "login": "Login", 
+  "mobile_num": "Mobile Number",
+  "password": "Password", 
+
+  "name": "Name", 
+  "email": "Email", 
+  "confirm_password": "Confirm Password", 
+  "sign_up": "Sign Up", 
+  "home": "Home",
+  "service": "Service", 
+  "notification": "Notification", 
+  "chat": "Chat", 
+  "fire_brigade": "Fire Truck",
+  "ambulance": "Ambulance",
+  "drinage": "Drinage",
+  "sab_bahan": "शववाहन",
+  "sadak_khaneko": "Sadak Khaneko",
+  "sadak_khaneko": "Sadak Khaneko",
+  "disaster": "Disaster",
+  "street_light": "Street Light", 
+  "dairy_cattle": "Dairy Cattle", 
+  "ward_info_desc": "Information of the wards of the municipality", 
+  "palika_jankari":  "Information of the Municipality", 
+  "emergency_alert": "Emergency Alert", 
+
+  "complaint": "Complaint",
+  "news_notice": "News",
+
+
+  "see_more": "See More",
+  "see_less": "See Less", 
+
+  "representatives": "Representatives", 
+  "employee": "Employees", 
+  "municipality_name": "Gokarneshwor Municipality", 
+  "address": "Jorpati, Kathmandu",
+  "department": "Department", 
+  "emergency_alert":"Emergency Alert", 
+  "others": "others", 
+  "health": "Health", 
+  "tourist": "Tourist", 
+  "view_all": "View All", 
+
+
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "proceed": "Proceed",
+
+
+  "login_required":"Login Required*",
+  "login_required_desc" : "To use the services of the Gokarneshwor Sewa app, please log in.",
+
+
+  
+  "rules_and_regulation": "Rules & Regulation",
+  "representative": "Representatives",
+  "important_places": "Important Places", 
+
+  "emergencyNum": "Emergency Number", 
+  
+
+
+
+
+
+}

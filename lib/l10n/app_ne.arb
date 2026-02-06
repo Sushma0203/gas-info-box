@@ -1,0 +1,62 @@
+{ 
+  "@_Authentication": "============ Authentication ================",
+  "login": "लगइन",
+  "mobile_num": "मोबाइल नम्बर", 
+  "password": "पासवर्ड",
+  "name": "नाम", 
+  "email": "इमेल", 
+  "confirm_password": "पासवर्ड पुष्टि गर्नुहोस्", 
+
+  "sign_up": "साइन अप", 
+  "home": "होम",
+  "service": "सेवा", 
+  "notification": "नोटिफिकेसन",
+  "chat": "च्याट",
+  "fire_brigade": "दमकल सेवा",
+  "ambulance": "एम्बुलेन्स सेवा",
+  "drinage": "ढल निकास",
+  "sab_bahan": "शववाहन",
+  "sadak_khaneko": "सडक खनेको",
+  "disaster": "विपद",
+  "street_light": "सडक बत्ती", 
+  "dairy_cattle": "छाडा गाईबस्तु", 
+   "ward_info_desc": "नगरपालिकाका वडाहरूको जानकारी", 
+  "palika_jankari": "नगरपालिकाको जानकारी", 
+  "employees": "कर्मचारीको जानकारी", 
+  "representatives": "प्रतिनिधिहरूको जानकारी", 
+  "emergency_alert": "इमर्जेन्सी अलर्ट", 
+  "complaint": "गुनासो",
+  "news_notice": "समाचार सूचना",
+
+  "see_more": "धेरै हेर्नुहोस्",
+  "see_less": "कम हेर्नुहोस्",
+
+
+  "representatives": "प्रतिनिधि", 
+  "employee": "कर्मचारी" , 
+  "municipality_name": "गोकर्णेश्वर नगरपालिका", 
+  "address": "जोरपाटी, काठमाडौं", 
+  "department": "विभाग",
+  "emergency_alert": "आपतकालीन सूचना",
+  "others": "अन्य",
+  "health": "स्वास्थ्य",
+  "tourist": "पर्यटन",
+  "view_all": "सबै हेर्नुहोस्", 
+
+  "cancel": "रद्द गर्नुहोस्",
+  "confirm": "पुष्टि गर्नुहोस्",
+  "proceed": "अगाडि बढ्नु",
+
+  "login_required": "लगइन आवश्यक छ*",
+  "login_required_desc" : "गोकर्णेश्वर सेवा एपका सुविधा प्रयोग गर्न कृपया लगइन गर्नुहोस्।",
+
+  "rules_and_regulation": "ऐन कानुन",
+  "representative": "प्रतिनिधि",
+  "important_places": "महत्त्वपूर्ण स्थानहरू",
+  "emergencyNum": "आपतकालीन नम्बर"
+
+  
+
+
+
+}
