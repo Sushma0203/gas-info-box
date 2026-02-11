@@ -6,6 +6,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:gas_flutter/core/abs_state/abs_normal_state.dart';
 import 'package:gas_flutter/core/app_template/dropdown_field_widget.dart';
 import 'package:gas_flutter/core/app_template/utils/form_validator.dart';
+import 'package:gas_flutter/core/app_template/utils/language_getter.dart';
 import 'package:gas_flutter/core/app_template/widget/button_widget.dart';
 import 'package:gas_flutter/core/app_template/widget/media/cubit/media_store_cubit.dart';
 import 'package:gas_flutter/core/app_template/widget/screen_padding.dart';
@@ -54,7 +55,7 @@ class _ProfileEditScreenState extends State<ProfileEditScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppbarWidget(
-        title: 'प्रोफाइल सम्पादन गर्नुहोस्',
+        title: isEnglish ? 'Edit Profile' : 'प्रोफाइल सम्पादन गर्नुहोस्',
       ),
       body: SingleChildScrollView(
         child: Form(
@@ -63,11 +64,11 @@ class _ProfileEditScreenState extends State<ProfileEditScreen> {
             child: Column(
               children: [
                 ProfileAvatarWidget(),
-            //      if (imagePath != null)
-            // CircleAvatar(
-            //   radius: 20,
-            //   backgroundImage: FileImage(File(imagePath!)),
-            // ),
+                //      if (imagePath != null)
+                // CircleAvatar(
+                //   radius: 20,
+                //   backgroundImage: FileImage(File(imagePath!)),
+                // ),
                 10.verticalSpace,
                 TextFieldWidget(
                   labelText: 'पूरा नाम (अंग्रेजी)',
@@ -85,7 +86,7 @@ class _ProfileEditScreenState extends State<ProfileEditScreen> {
                   labelText: 'इमेल',
                   controller: _emailController,
                   validator: FormValidator.validateEmail,
-                  enabled:false,
+                  // enabled: false,
                 ),
                 10.verticalSpace,
                 TextFieldWidget(

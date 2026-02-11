@@ -107,11 +107,11 @@ class _WardInfoViewState extends State<WardInfoView> {
       title: 'योजना प्रगति',
       routes: RouteName.yojanaListScreen,
     ),
-    WardInfoModel(
-      assetName: AssetSource.defaultAssetsSource.weatherSvg,
-      title: 'प्रकोप अलेर्ट',
-      routes: RouteName.streamflowScreen,
-    ),
+    // WardInfoModel(
+    //   assetName: AssetSource.defaultAssetsSource.weatherSvg,
+    //   title: 'प्रकोप अलेर्ट',
+    //   routes: RouteName.streamflowScreen,
+    // ),
   ];
 
   @override

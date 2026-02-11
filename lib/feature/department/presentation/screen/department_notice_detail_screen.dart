@@ -23,7 +23,9 @@ class _DepartmentNoticeDetailScreenState
     extends State<DepartmentNoticeDetailScreen> {
   @override
   void initState() {
-    context.read<HomeNoticeDetailCubit>().fetchNotice(id: widget.noticeId);
+    context
+        .read<HomeNoticeDetailCubit>()
+        .fetchNotice(id: widget.noticeId.toString());
     super.initState();
   }
 

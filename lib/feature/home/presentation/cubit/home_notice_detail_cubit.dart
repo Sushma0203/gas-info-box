@@ -10,7 +10,7 @@ class HomeNoticeDetailCubit extends BaseCubit<AbsNormalState<NoticeDao>> {
 
   void resetState() => emit(initialState<NoticeDao>());
 
-  void fetchNotice({required int id}) async {
+  void fetchNotice({required String id}) async {
     emit(refreshState(null));
     AbsNormalState<NoticeDao> updatedState = await callApiForMap(
       absNormalState: state,

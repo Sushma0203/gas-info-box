@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:gas_flutter/core/abs_state/abs_normal_state.dart';
 import 'package:gas_flutter/core/abs_view/abs_normal_view.dart';
+import 'package:gas_flutter/core/app_template/utils/language_getter.dart';
 import 'package:gas_flutter/core/app_template/widget/image_renderer_widget.dart';
 import 'package:gas_flutter/core/app_template/widget/screen_padding.dart';
 import 'package:gas_flutter/core/app_template/widget/text_widget.dart';
@@ -97,8 +98,11 @@ class _NewsDetailScreenState extends State<NewsDetailScreen> {
                       children: [
                         15.verticalSpace,
                         TextWidget(
-                          state.data?.title ?? '',
+                          isEnglish
+                              ? (state.data?.title ?? '')
+                              : (state.data?.titleNe ?? ''),
                           textType: TextTypeConstants.custom,
+                          color: AppColors.primaryColor,
                           textOptions: TextOptions(
                             fontSize: 20.sp,
                             fontWeight: FontWeight.w600,

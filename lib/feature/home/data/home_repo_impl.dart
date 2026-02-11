@@ -8,7 +8,6 @@ import 'package:injectable/injectable.dart';
 import 'package:network_service/network/constant/enums.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 
-
 interface class HomeRoutes {
   final String articleListUrl = '/articleList';
   final String noticeListUrl = '/noticeList';
@@ -217,7 +216,7 @@ class HomeRepoImpl implements HomeRepo {
 
   @override
   FutureDynamicFailure getNoticeDetail({
-    required int id,
+    required String id,
   }) {
     return getIt<BaseApiRequest>().getResponse(
       endPoint: '${homeRoutes.noticeListUrl}/$id',

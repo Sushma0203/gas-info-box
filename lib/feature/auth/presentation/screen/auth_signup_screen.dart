@@ -6,6 +6,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:gas_flutter/core/abs_state/abs_normal_state.dart';
 import 'package:gas_flutter/core/app_template/dropdown_field_widget.dart';
 import 'package:gas_flutter/core/app_template/utils/form_validator.dart';
+import 'package:gas_flutter/core/app_template/utils/language_getter.dart';
 import 'package:gas_flutter/core/app_template/widget/button_widget.dart';
 import 'package:gas_flutter/core/app_template/widget/error_message_widget.dart';
 import 'package:gas_flutter/core/app_template/widget/media/cubit/media_store_cubit.dart';
@@ -78,7 +79,7 @@ class AuthSignupScreenState extends State<AuthSignupScreen> {
                           width: 50.h,
                         ),
                         TextWidget(
-                          'दर्ता फाराम',
+                          isEnglish ? 'Registration Form' : 'दर्ता फाराम',
                           textType: TextTypeConstants.custom,
                           color: AppColors.whiteColor,
                           textOptions: TextOptions(
@@ -94,7 +95,7 @@ class AuthSignupScreenState extends State<AuthSignupScreen> {
                     ProfileAvatarWidget(),
                     8.verticalSpace,
                     TextWidget(
-                      'फोटो राख्नुहोस्',
+                      isEnglish ? 'Pic Upload' : 'फोटो राख्नुहोस्',
                       textType: TextTypeConstants.custom,
                       color: AppColors.whiteColor,
                       textOptions: TextOptions(
@@ -209,7 +210,9 @@ class AuthSignupScreenState extends State<AuthSignupScreen> {
                     },
                   ),
                   CheckboxListTile(
-                    title: Text('गोकर्णेश्वर नगरवासी हो?'),
+                    title: Text(isEnglish
+                        ? 'is Gokarneshwor Resident ?'
+                        : 'गोकर्णेश्वर नगरवासी हो?'),
                     value: _isChecked,
                     onChanged: (bool? value) {
                       setState(() {
@@ -239,7 +242,7 @@ class AuthSignupScreenState extends State<AuthSignupScreen> {
                                   Icons.location_city,
                                   color: AppColors.primaryColor.lightModeColor,
                                 ),
-                                hintText: 'वडा नं',
+                                hintText: isEnglish ? 'Ward No' : 'वडा नं',
                                 selectedItem: ward,
                                 items: state.absNormalStatus ==
                                         AbsNormalStatus.success

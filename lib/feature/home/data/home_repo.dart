@@ -94,7 +94,7 @@ abstract class HomeRepo {
   });
 
   FutureDynamicFailure getNoticeDetail({
-    required int id,
+    required String id,
   });
   FutureDynamicFailure fetchWadaPatra({
     required PaginationFilterParamModel queryFilter,

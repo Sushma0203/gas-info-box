@@ -32,6 +32,7 @@ import 'package:gas_flutter/feature/department/domain/model/deparment_model.dart
 import 'package:gas_flutter/feature/department/presentation/cubit/department_detail_tabbar_cubit.dart';
 import 'package:gas_flutter/feature/department/presentation/screen/deparment_detail_screen.dart';
 import 'package:gas_flutter/feature/department/presentation/screen/deparment_news_detail_screen.dart';
+import 'package:gas_flutter/feature/department/presentation/screen/department_notice_detail_screen.dart';
 import 'package:gas_flutter/feature/department/presentation/screen/department_services_screen.dart';
 import 'package:gas_flutter/feature/e_sifarish/bloc/apply_sifaris/apply_sifaris_bloc.dart';
 import 'package:gas_flutter/feature/e_sifarish/bloc/get_house_land_info_sifarish/get_house_land_info_sifarish_cubit.dart';
@@ -89,6 +90,7 @@ import 'package:gas_flutter/feature/home/presentation/screen/nagarik_wada_patra_
 import 'package:gas_flutter/feature/home/presentation/screen/nagarik_wada_patra_screen.dart';
 import 'package:gas_flutter/feature/home/presentation/screen/news_detail_screen.dart';
 import 'package:gas_flutter/feature/home/presentation/screen/news_notice_screen.dart';
+import 'package:gas_flutter/feature/home/presentation/screen/notice_detail_screen.dart';
 import 'package:gas_flutter/feature/home/presentation/screen/notice_screen.dart';
 import 'package:gas_flutter/feature/home/presentation/screen/palika_info_screen.dart';
 import 'package:gas_flutter/feature/home/presentation/screen/rules_and_regulation_screen.dart';
@@ -142,7 +144,7 @@ import 'package:gas_flutter/feature/tourist_place/presentation/screen/tourist_li
 import 'package:gas_flutter/feature/weather/presentation/cubit/streamflow_cubit.dart';
 import 'package:gas_flutter/feature/weather/presentation/cubit/weather_cubit.dart';
 import 'package:gas_flutter/feature/weather/presentation/screen/stream_flow_screen.dart';
-import 'package:gas_flutter/feature/weather/presentation/screen/weather_info.dart';
+import 'package:gas_flutter/feature/weather/presentation/screen/weather_info_od.dart';
 import 'package:gas_flutter/feature/weather/presentation/service/hiwat_river_service.dart';
 import 'package:gas_flutter/feature/weather/presentation/service/hiwat_weather_service.dart';
 import 'package:gas_flutter/feature/yojana/presentation/cubit/yojana_detail_cubit.dart';
@@ -360,9 +362,16 @@ class RouteGenerator {
         return _fadeRoute(
           BlocProvider(
             create: (context) => HomeNoticeDetailCubit(),
-            child: DeparmentNewsDetailScreen(articleId: arg as int),
+            child: NoticeDetailScreen(arg: arg as NoticeDetailScreenArg),
           ),
         );
+      // case RouteName.noticeDetailScreen:
+      //   return _fadeRoute(
+      //     BlocProvider(
+      //       create: (context) => HomeNoticeDetailCubit(),
+      //       child: NoticeDetailScreen(),
+      //     ),
+      //   );
 
       case RouteName.representiveDetailScreen:
         return _fadeRoute(

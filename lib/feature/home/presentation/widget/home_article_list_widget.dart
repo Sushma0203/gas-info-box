@@ -4,6 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:gas_flutter/core/abs_state/abs_normal_state.dart';
 import 'package:gas_flutter/core/abs_state/abs_pagination_state.dart';
 import 'package:gas_flutter/core/abs_view/abs_pagination_view.dart';
+import 'package:gas_flutter/core/app_template/utils/language_getter.dart';
 import 'package:gas_flutter/core/app_template/widget/dialog/dialog_widget.dart';
 import 'package:gas_flutter/core/app_template/widget/image_renderer_widget.dart';
 import 'package:gas_flutter/core/app_template/widget/light_background_widget.dart';
@@ -95,7 +96,9 @@ class _HomeArticleListWidgetState extends State<HomeArticleListWidget> {
           padding: EdgeInsets.symmetric(horizontal: 16.w, vertical: 10.h),
           children: [
             TextWidget(
-              "ताजा समाचार र नविनतम अपडेट",
+              isEnglish
+                  ? "Latest News & Updates"
+                  : "ताजा समाचार र नविनतम अपडेट",
               textAlign: TextAlign.center,
               color: AppColors.primaryColor,
               textOptions: TextOptions(
@@ -141,9 +144,13 @@ class _HomeArticleListWidgetState extends State<HomeArticleListWidget> {
               ...sortedData.map((section) {
                 final categoryData = section.entries.first.value;
                 final category = categoryData.first.category;
-                final categoryName =
-                    category?.name?.np ?? categoryData.first.categoryName ?? "";
+                // final categoryName =
+                //     category?.name?.np ?? categoryData.first.categoryName ?? "";
+                final categoryName = isEnglish
+                    ? (category?.name?.en ?? '')
+                    : (category?.name?.np ?? '');
 
+                // print(' category name: ' + categoryName);
                 return Padding(
                   padding: EdgeInsets.only(bottom: 10.h),
                   child: CardContainerWidget(
@@ -186,7 +193,9 @@ class _HomeArticleListWidgetState extends State<HomeArticleListWidget> {
                               return newsCard(
                                 id: item.id ?? 0,
                                 createdAt: item.createdAt ?? '',
-                                title: item.title ?? '',
+                                title: isEnglish
+                                    ? (item.title ?? '')
+                                    : (item.titleNe ?? ''),
                                 subtitle: item.titleNe ?? '',
                                 body: item.description ?? '',
                                 imageUrl: item.image ?? '',

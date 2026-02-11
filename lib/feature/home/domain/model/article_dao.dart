@@ -96,16 +96,19 @@ class Category {
 
 class Name {
   String? np;
+  String? en; // 👈 NEW
 
-  Name({this.np});
+  Name({this.np, this.en});
 
   Name.fromJson(Map<String, dynamic> json) {
     np = json['np'];
+    en = json['en']; // 👈 parse English
   }
 
   Map<String, dynamic> toJson() {
-    final Map<String, dynamic> data = new Map<String, dynamic>();
-    data['np'] = this.np;
+    final Map<String, dynamic> data = {};
+    data['np'] = np;
+    data['en'] = en; // 👈 send English
     return data;
   }
 }

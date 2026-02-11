@@ -12,6 +12,7 @@ import 'package:gas_flutter/feature/department/presentation/widget/department_de
 import 'package:gas_flutter/feature/home/domain/model/article_dao.dart';
 import 'package:gas_flutter/feature/home/presentation/cubit/home_article_list_cubit.dart';
 import 'package:gas_flutter/feature/home/presentation/widget/home_article_list_widget.dart';
+import 'package:gas_flutter/core/app_template/utils/language_getter.dart';
 
 class ViewMoreViewModel {
   final int? categoryId;
@@ -65,9 +66,12 @@ class _ViewMoreNewsFeedScreenState extends State<ViewMoreNewsFeedScreen> {
     return Scaffold(
       backgroundColor: Color(0xFFF4FEFF),
       appBar: AppbarWidget(
-        title: widget.viewModel.categoryName ??
-            widget.viewModel.category?.name?.np ??
-            "",
+        title: isEnglish
+            ? (widget.viewModel.category?.name?.np ?? '')
+            : (widget.viewModel.category?.name?.en ?? ''),
+        // widget.viewModel.categoryName ??
+        //     widget.viewModel.category?.name?.np ??
+        //     "",
       ),
       body: BlocBuilder<HomeArticleListCubit,
           AbsPaginationState<List<ArticleDao>>>(
@@ -94,7 +98,8 @@ class _ViewMoreNewsFeedScreenState extends State<ViewMoreNewsFeedScreen> {
                   child: newsCard(
                     id: item.id ?? 0,
                     createdAt: item.createdAt ?? '',
-                    title: item.title ?? '',
+                    title:
+                        isEnglish ? (item.title ?? '') : (item.titleNe ?? ''),
                     subtitle: item.titleNe ?? '',
                     body: item.description ?? '',
                     imageUrl: item.image ?? '',

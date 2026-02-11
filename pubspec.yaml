@@ -150,6 +150,9 @@ dependencies:
 
   flutter_downloader: ^1.11.4
   fl_chart: ^0.66.2
+  syncfusion_flutter_pdfviewer: ^26.1.41
+  open_filex: ^4.7.0
+  
 dev_dependencies:
   flutter_test:
     sdk: flutter
