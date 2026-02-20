@@ -38,7 +38,7 @@ class DatePickerUtils {
     required BuildContext context,
     picker.NepaliDateTime? initialDate,
   }) async {
-    return await picker.showMaterialDatePicker(
+    return await picker.showNepaliDatePicker(
       context: context,
       initialDate: initialDate ?? picker.NepaliDateTime.now(),
       firstDate: picker.NepaliDateTime(2000),

@@ -153,10 +153,10 @@ class NotificationService {
     // do not show notification if notification is for chat and user is in chat screen
 
     flutterLocalNotificationsPlugin.show(
-      notificationId,
-      message.data['title'] ?? "-",
-      parsedstring1,
-      platformChannelSpecifics,
+      id: notificationId,
+      title: message.data['title'] ?? "-",
+      body: parsedstring1,
+      notificationDetails: platformChannelSpecifics,
       payload: json.encode(payload),
     );
     void showProgressNotification({
@@ -192,10 +192,10 @@ class NotificationService {
 
       if (Platform.isAndroid) {
         flutterLocalNotificationsPlugin.show(
-          id,
-          notificationTitle,
-          notificationBody,
-          platformChannelSpecifics,
+          id: id,
+          title: notificationTitle,
+          body: notificationBody,
+          notificationDetails: platformChannelSpecifics,
           payload: payload,
         );
       }
@@ -251,7 +251,7 @@ class NotificationService {
           );
 
       await flutterLocalNotificationsPlugin.initialize(
-        initializationSettings,
+        settings: initializationSettings,
         onDidReceiveNotificationResponse:
             onDidReceiveBackgroundNotificationResponse,
         onDidReceiveBackgroundNotificationResponse:

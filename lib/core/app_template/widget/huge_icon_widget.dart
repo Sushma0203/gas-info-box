@@ -5,7 +5,7 @@ import 'package:hugeicons/hugeicons.dart';
 // Import your HugeIcons and AppColors files as needed
 
 class HugeIconWidget extends StatelessWidget {
-  final IconData icon;
+  final dynamic icon;
   final Color? color;
   final double size;
 

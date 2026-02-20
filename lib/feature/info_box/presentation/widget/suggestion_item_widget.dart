@@ -89,7 +89,7 @@ class SuggestionItemWidget extends StatelessWidget {
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      const Icon(HugeIcons.strokeRoundedClock01,
+                      const HugeIcon(icon: HugeIcons.strokeRoundedClock01,
                           size: 18, color: Colors.redAccent),
                       const SizedBox(width: 8),
                       Expanded(

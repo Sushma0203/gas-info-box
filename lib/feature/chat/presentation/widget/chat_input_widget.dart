@@ -82,9 +82,9 @@ class _ChatInputWidgetState extends State<ChatInputWidget>
                 await _submit(model: chatMsgModel);
               }
             },
-            child: HugeIcon(
+            child: Icon(
+              CupertinoIcons.photo,
               color: AppColors.primaryColor.lightModeColor,
-              icon: CupertinoIcons.photo,
               size: 30.h,
             ),
           ),

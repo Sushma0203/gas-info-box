@@ -20,7 +20,7 @@ class WardInfoModel {
   String routes;
   String? description;
 
-  IconData? icon;
+  dynamic icon;
 
   WardInfoModel({
     required this.title,
@@ -229,7 +229,7 @@ class _WardInfoViewState extends State<WardInfoView> {
   Widget _buildWardInfoItems(
       {required String assetName,
       required String title,
-      IconData? icon,
+      dynamic icon,
       required Function() ontap}) {
     return InkWell(
       onTap: ontap,
@@ -239,8 +239,8 @@ class _WardInfoViewState extends State<WardInfoView> {
         child: Column(
           children: [
             icon != null
-                ? Icon(
-                    icon,
+                ? HugeIcon(
+                    icon: icon,
                     size: 35.h,
                     color: AppColors.greyColor.lightModeColor,
                   )

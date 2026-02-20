@@ -1755,7 +1755,7 @@ class ProfileSummaryView extends StatelessWidget {
     );
   }
 
-  Widget _buildSection(String title, IconData icon, List<Widget> children) {
+  Widget _buildSection(String title, dynamic icon, List<Widget> children) {
     return ShadowBorderContainer(
       child: Padding(
         padding: const EdgeInsets.all(16),
@@ -1764,11 +1764,17 @@ class ProfileSummaryView extends StatelessWidget {
           children: [
             Row(
               children: [
-                Icon(
-                  icon,
-                  size: 22.sp,
-                  color: AppColors.primaryColor.lightModeColor,
-                ),
+                icon is IconData
+                    ? Icon(
+                        icon,
+                        size: 22.sp,
+                        color: AppColors.primaryColor.lightModeColor,
+                      )
+                    : HugeIcon(
+                        icon: icon,
+                        size: 22.sp,
+                        color: AppColors.primaryColor.lightModeColor,
+                      ),
                 const SizedBox(width: 8),
                 TextWidget(
                   title,
